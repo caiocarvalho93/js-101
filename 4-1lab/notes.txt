@@ -1,0 +1,4 @@
+So i created the format for full name, capitalization and etc... 
+calculate total cost with the tax formula given 
+calculate cost with discount created and on the last step I refactored step 2 all completed. 
+I also checked the three conditions if it was over 18, not employed , (elgible or not) etc.. 
